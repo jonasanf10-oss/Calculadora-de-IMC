@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora de IMC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Estrutura HTML para a calculadora de IMC -->
+
+    <main class="Pcontainer">
+        <h1>Calculadora de IMC</h1>
+
+<!-- Formulário para entrada de peso e altura -->
+
+        <div class="form-group">
+            <label for="peso">Peso (kg):</label>
+            <input type="number" id="peso" placeholder="Digite seu peso">
+        </div>
+        <div class="form-group">
+            <label for="altura">Altura (m):</label>
+            <input type="number" id="altura" placeholder="Digite sua altura">
+        </div>
+
+<!-- Botão para calcular o IMC -->
+
+        <button id="calcular">Calcular IMC</button>
+
+        <p id="resultado"></p>
+        <p id="classificacao"></p>
+    </main>
+
+<!-- Inclusão do script JavaScript para calcular o IMC -->
+
+    <script src="script.js"></script>
+</body>
+</html>
